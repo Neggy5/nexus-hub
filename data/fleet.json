@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T06:37:00.647Z",
+ "updatedAt": "2026-12-28T06:38:16.148Z",
  "fleet": [
   {
    "id": "nexus-v2",
@@ -7,9 +7,9 @@
    "online": true,
    "status": "ok",
    "linked": 71,
-   "uptime": "27326s",
+   "uptime": "27402s",
    "version": null,
-   "checkedAt": "2026-12-28T06:36:59.698Z"
+   "checkedAt": "2026-12-28T06:38:15.417Z"
   },
   {
    "id": "nexus-md",
@@ -17,9 +17,9 @@
    "online": true,
    "status": "ok",
    "linked": 17,
-   "uptime": "483243s",
+   "uptime": "483319s",
    "version": null,
-   "checkedAt": "2026-12-28T06:36:59.949Z"
+   "checkedAt": "2026-12-28T06:38:15.554Z"
   },
   {
    "id": "dreadfang",
@@ -27,9 +27,9 @@
    "online": true,
    "status": "ok",
    "linked": 4,
-   "uptime": "371351s",
+   "uptime": "371426s",
    "version": null,
-   "checkedAt": "2026-12-28T06:36:59.992Z"
+   "checkedAt": "2026-12-28T06:38:15.819Z"
   },
   {
    "id": "zuko-xmd",
@@ -37,9 +37,9 @@
    "online": true,
    "status": "ok",
    "linked": null,
-   "uptime": "2447144s",
+   "uptime": "2447219s",
    "version": null,
-   "checkedAt": "2026-12-28T06:37:00.228Z"
+   "checkedAt": "2026-12-28T06:38:15.934Z"
   },
   {
    "id": "zuko-xmd-v2",
@@ -49,7 +49,7 @@
    "linked": null,
    "uptime": null,
    "version": null,
-   "checkedAt": "2026-12-28T06:37:00.470Z"
+   "checkedAt": "2026-12-28T06:38:16.063Z"
   },
   {
    "id": "lumina",
@@ -59,7 +59,7 @@
    "linked": null,
    "uptime": null,
    "version": null,
-   "checkedAt": "2026-12-28T06:37:00.647Z"
+   "checkedAt": "2026-12-28T06:38:16.148Z"
   }
  ]
 }
