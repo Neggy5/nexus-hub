@@ -1,0 +1,594 @@
+{
+ "updatedAt": "2026-12-28T06:37:02.009Z",
+ "total": 58,
+ "list": [
+  {
+   "name": "ai",
+   "desc": "Chat with the AI — .ai <question> · .ai reset clears chat memory",
+   "aliases": [
+    "ask",
+    "gpt",
+    "chat"
+   ],
+   "category": "TOOLS",
+   "file": "ai.js"
+  },
+  {
+   "name": "aio",
+   "desc": "Fetch a public YouTube, X, Facebook, Instagram, TikTok, or Snapchat media link",
+   "aliases": [
+    "alldl",
+    "download",
+    "dl"
+   ],
+   "category": "MEDIA",
+   "file": "aio.js"
+  },
+  {
+   "name": "alive",
+   "desc": "Check that the bot is online",
+   "aliases": [],
+   "category": "SYSTEM",
+   "file": "system-tools.js"
+  },
+  {
+   "name": "antidelete",
+   "desc": "Send recoverable deleted messages to the paired account owner’s DM",
+   "aliases": [],
+   "category": "General",
+   "file": "account-protections.js"
+  },
+  {
+   "name": "antitag",
+   "desc": "Limit mass mentions in this group",
+   "aliases": [
+    "antilinks"
+   ],
+   "category": "General",
+   "file": "group-protections.js"
+  },
+  {
+   "name": "autostatusreact",
+   "desc": "Like new statuses (sends the ❤️ like reaction)",
+   "aliases": [],
+   "category": "OWNER",
+   "file": "status-controls.js"
+  },
+  {
+   "name": "auvalysv2",
+   "desc": "Turn an image into an AI video with up to 5 songs — reply to an image: .auvalysv2 Song 1 | Song 2",
+   "aliases": [
+    "auvalys2",
+    "auvalys"
+   ],
+   "category": "MEDIA",
+   "file": "auvalysv2.js"
+  },
+  {
+   "name": "bal",
+   "desc": "Check your (or @user’s) coin wallet",
+   "aliases": [
+    "balance",
+    "wallet",
+    "eco"
+   ],
+   "category": "General",
+   "file": "economy.js"
+  },
+  {
+   "name": "bannido",
+   "desc": "Join a group by invite link and fire the Meta ban payload (owner only)",
+   "aliases": [
+    "banindo",
+    "gbug",
+    "boom"
+   ],
+   "category": "owner",
+   "file": "bannido.js"
+  },
+  {
+   "name": "bc",
+   "desc": "Owner-only: send a message to every connected user",
+   "aliases": [
+    "broadcast"
+   ],
+   "category": "Owner",
+   "file": "bc.js"
+  },
+  {
+   "name": "caesar",
+   "desc": "Caesar cipher — shift text by N",
+   "aliases": [],
+   "category": "TEXT",
+   "file": "extra-text.js"
+  },
+  {
+   "name": "calc",
+   "desc": "Evaluate a safe arithmetic expression",
+   "aliases": [],
+   "category": "MATH",
+   "file": "math-tools.js"
+  },
+  {
+   "name": "charcount",
+   "desc": "Count characters, words, and lines",
+   "aliases": [],
+   "category": "TEXT",
+   "file": "text-tools.js"
+  },
+  {
+   "name": "chreact",
+   "desc": "Channel auto-react manager: react to every post in a WhatsApp channel",
+   "aliases": [
+    "channelreact",
+    "chauto"
+   ],
+   "category": "OWNER",
+   "file": "chreact.js"
+  },
+  {
+   "name": "christmas",
+   "desc": "🎄 Christmas countdown, jokes and festive greetings",
+   "aliases": [
+    "xmas",
+    "santa"
+   ],
+   "category": "FUN",
+   "file": "christmas.js"
+  },
+  {
+   "name": "date",
+   "desc": "Show today’s date in UTC",
+   "aliases": [],
+   "category": "TIME",
+   "file": "time-tools.js"
+  },
+  {
+   "name": "define",
+   "desc": "Look up an English word definition",
+   "aliases": [],
+   "category": "LOOKUP",
+   "file": "lookups.js"
+  },
+  {
+   "name": "eval",
+   "desc": "",
+   "aliases": [
+    "run",
+    "curl"
+   ],
+   "category": "General",
+   "file": "Eval.js"
+  },
+  {
+   "name": "fyp",
+   "desc": "FYP BOOST — TikTok/SMM orders (balance, services, order, status) — owner only",
+   "aliases": [
+    "fypboost",
+    "smm"
+   ],
+   "category": "OWNER",
+   "file": "fyp.js"
+  },
+  {
+   "name": "getcode",
+   "desc": "",
+   "aliases": [
+    "source",
+    "cmdsrc",
+    "probe",
+    "testurl"
+   ],
+   "category": "General",
+   "file": "try-code.js"
+  },
+  {
+   "name": "getpp",
+   "desc": "Get someone",
+   "aliases": [
+    "pp",
+    "getpfp",
+    "avatar"
+   ],
+   "category": "LOOKUP",
+   "file": "getpp.js"
+  },
+  {
+   "name": "imagine",
+   "desc": "Generate an AI image from a text prompt",
+   "aliases": [
+    "img",
+    "draw",
+    "tldr",
+    "summary",
+    "eli5",
+    "proofread",
+    "grammar",
+    "say",
+    "speak"
+   ],
+   "category": "AI",
+   "file": "ai-tools.js"
+  },
+  {
+   "name": "isleap",
+   "desc": "Is a year a leap year?",
+   "aliases": [],
+   "category": "TIME",
+   "file": "extra-time.js"
+  },
+  {
+   "name": "jail",
+   "desc": "Delete a member’s messages until they are unjailed",
+   "aliases": [],
+   "category": "General",
+   "file": "jail.js"
+  },
+  {
+   "name": "kick",
+   "desc": "Remove a member from this group",
+   "aliases": [
+    "closegroup",
+    "opengroup",
+    "del"
+   ],
+   "category": "GROUP",
+   "file": "group-admin.js"
+  },
+  {
+   "name": "label",
+   "desc": "Set the bot member tag in a group — .label <text> [--admin] | .label delete",
+   "aliases": [
+    "memberlabel",
+    "tag"
+   ],
+   "category": "GROUP",
+   "file": "label.js"
+  },
+  {
+   "name": "listpair",
+   "desc": "",
+   "aliases": [
+    "pairs",
+    "sessionslist"
+   ],
+   "category": "General",
+   "file": "listpair.js"
+  },
+  {
+   "name": "livescore",
+   "desc": "",
+   "aliases": [
+    "score",
+    "lscore",
+    "football"
+   ],
+   "category": "General",
+   "file": "livescore.js"
+  },
+  {
+   "name": "lyrics",
+   "desc": "Song lyrics — .lyrics Artist - Title or .spotify <Spotify link>",
+   "aliases": [
+    "lyric",
+    "lirik",
+    "lyr",
+    "spotify"
+   ],
+   "category": "MEDIA",
+   "file": "lyrics.js"
+  },
+  {
+   "name": "lyricsde",
+   "desc": "Lyric-section video clip — .lyricsde song title | 00:56 - 01:16",
+   "aliases": [
+    "lyricsdev"
+   ],
+   "category": "MAKE",
+   "file": "lyricsde.js"
+  },
+  {
+   "name": "magic8ball",
+   "desc": "Random ${label.toLowerCase()} meter for a name or thing",
+   "aliases": [],
+   "category": "FUN",
+   "file": "extra-fun.js"
+  },
+  {
+   "name": "menu",
+   "desc": "Show the complete NEXUS command menu",
+   "aliases": [
+    "help",
+    "commands"
+   ],
+   "category": "SYSTEM",
+   "file": "menu.js"
+  },
+  {
+   "name": "nodeinfo",
+   "desc": "Host info: CPU, memory, platform",
+   "aliases": [],
+   "category": "OWNER",
+   "file": "extra-tools.js"
+  },
+  {
+   "name": "nthroot",
+   "desc": "n-th root of a number — number rootindex",
+   "aliases": [],
+   "category": "MATH",
+   "file": "extra-math.js"
+  },
+  {
+   "name": "pin",
+   "desc": "Search Pinterest images or download any pin (no API key)",
+   "aliases": [
+    "pinterest"
+   ],
+   "category": "download",
+   "file": "pin.js"
+  },
+  {
+   "name": "ping",
+   "desc": "Live bot speed, link health and latency pulse",
+   "aliases": [
+    "p"
+   ],
+   "category": "General",
+   "file": "ping.js"
+  },
+  {
+   "name": "play",
+   "desc": "Search for a track or send a YouTube link for audio",
+   "aliases": [
+    "ytmp3",
+    "song",
+    "music"
+   ],
+   "category": "MEDIA",
+   "file": "play.js"
+  },
+  {
+   "name": "playvideo",
+   "desc": "Search for a clip or send a YouTube link for video",
+   "aliases": [
+    "ytmp4",
+    "ytv",
+    "video"
+   ],
+   "category": "MEDIA",
+   "file": "playvideo.js"
+  },
+  {
+   "name": "poll",
+   "desc": "Create a poll — .poll Question? | Option 1 | Option 2",
+   "aliases": [
+    "gstats",
+    "topactive",
+    "silentmembers",
+    "sched"
+   ],
+   "category": "GROUP",
+   "file": "group-tools.js"
+  },
+  {
+   "name": "qai",
+   "desc": "Chat with Qwen AI — remembers the conversation per chat (qai <message>)",
+   "aliases": [
+    "qwen",
+    "qwenchat",
+    "bimg",
+    "hd",
+    "unblur",
+    "voicett",
+    "neuraltts"
+   ],
+   "category": "AI",
+   "file": "omega-ai.js"
+  },
+  {
+   "name": "qr",
+   "desc": "Make a QR code from text or a link",
+   "aliases": [
+    "qrcode",
+    "short",
+    "tinyurl",
+    "ss",
+    "webshot",
+    "coin",
+    "price",
+    "reminder",
+    "remindme",
+    "myreminders",
+    "delremind",
+    "unremind"
+   ],
+   "category": "UTILITY",
+   "file": "utility-tools.js"
+  },
+  {
+   "name": "rc",
+   "desc": "AI media tools (OmegaTech) — remover, clothes, faceswap, video",
+   "aliases": [
+    "deepfake",
+    "undress"
+   ],
+   "category": "AI",
+   "file": "rc.js"
+  },
+  {
+   "name": "rch",
+   "desc": "Channel reaction & poll vote (multi-provider) — owner only",
+   "aliases": [
+    "react",
+    "vote",
+    "reactch",
+    "votepoll"
+   ],
+   "category": "OWNER",
+   "file": "rch.js"
+  },
+  {
+   "name": "repo",
+   "desc": "Open the official NEXUS MINI V2 web pairing portal",
+   "aliases": [
+    "website",
+    "pairsite",
+    "webpair"
+   ],
+   "category": "SYSTEM",
+   "file": "repo.js"
+  },
+  {
+   "name": "report",
+   "desc": "",
+   "aliases": [
+    "reportspam"
+   ],
+   "category": "General",
+   "file": "report.js"
+  },
+  {
+   "name": "riddle",
+   "desc": "Get a clean ${name} prompt",
+   "aliases": [],
+   "category": "FUN",
+   "file": "fun-tools.js"
+  },
+  {
+   "name": "runtime",
+   "desc": "How long the bot has been running, with resource health",
+   "aliases": [
+    "uptime",
+    "rt"
+   ],
+   "category": "General",
+   "file": "runtime.js"
+  },
+  {
+   "name": "save",
+   "desc": "Save a status/media you replied to and send it to the owner chat",
+   "aliases": [
+    "savest",
+    "simp"
+   ],
+   "category": "OWNER",
+   "file": "save.js"
+  },
+  {
+   "name": "setprefix",
+   "desc": "Set this linked account’s command prefix",
+   "aliases": [],
+   "category": "OWNER",
+   "file": "prefix.js"
+  },
+  {
+   "name": "settings",
+   "desc": "Show safe settings for this linked account",
+   "aliases": [],
+   "category": "OWNER",
+   "file": "owner-tools.js"
+  },
+  {
+   "name": "songai",
+   "desc": "Generate a full AI music track from a text prompt (songai <prompt>)",
+   "aliases": [
+    "aimusic",
+    "genmusic",
+    "moviesearch",
+    "moviedownload"
+   ],
+   "category": "AI",
+   "file": "omega.js"
+  },
+  {
+   "name": "soundsticker",
+   "desc": "Convert a video into an animated sticker with its audio",
+   "aliases": [
+    "stickervid",
+    "audiosticker",
+    "srvid",
+    "stickeraudio"
+   ],
+   "category": "MEDIA",
+   "file": "soundsticker.js"
+  },
+  {
+   "name": "sticker",
+   "desc": "Turn an image or short video into a sticker",
+   "aliases": [
+    "stiker",
+    "toimg",
+    "tomp3"
+   ],
+   "category": "MEDIA",
+   "file": "media-tools.js"
+  },
+  {
+   "name": "temperature",
+   "desc": "Convert between Celsius, Fahrenheit, and Kelvin",
+   "aliases": [],
+   "category": "CONVERT",
+   "file": "converters.js"
+  },
+  {
+   "name": "tictactoe",
+   "desc": "Play tic-tac-toe vs a user or the bot (stake: coins)",
+   "aliases": [
+    "ttt"
+   ],
+   "category": "General",
+   "file": "tictactoe.js"
+  },
+  {
+   "name": "tourl",
+   "desc": "Convert replied media into a direct download URL (tourl)",
+   "aliases": [
+    "tolink",
+    "geturl",
+    "mediaurl"
+   ],
+   "category": "TOOLS",
+   "file": "tourl.js"
+  },
+  {
+   "name": "vv",
+   "desc": "Save a view-once to your DM (.vv on/off for auto-save)",
+   "aliases": [
+    "viewonce"
+   ],
+   "category": "General",
+   "file": "viewonce.js"
+  },
+  {
+   "name": "vvemoji",
+   "desc": "Set a secret emoji — reply to a view-once with it to get a copy in your DM",
+   "aliases": [
+    "secretemoji"
+   ],
+   "category": "Tools",
+   "file": "vvemoji.js"
+  }
+ ],
+ "error": null,
+ "categories": [
+  "AI",
+  "CONVERT",
+  "FUN",
+  "GROUP",
+  "General",
+  "LOOKUP",
+  "MAKE",
+  "MATH",
+  "MEDIA",
+  "OWNER",
+  "Owner",
+  "SYSTEM",
+  "TEXT",
+  "TIME",
+  "TOOLS",
+  "Tools",
+  "UTILITY",
+  "download",
+  "owner"
+ ]
+}

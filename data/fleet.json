@@ -1,0 +1,65 @@
+{
+ "updatedAt": "2026-12-28T06:37:00.647Z",
+ "fleet": [
+  {
+   "id": "nexus-v2",
+   "name": "NEXUS MINI V2",
+   "online": true,
+   "status": "ok",
+   "linked": 71,
+   "uptime": "27326s",
+   "version": null,
+   "checkedAt": "2026-12-28T06:36:59.698Z"
+  },
+  {
+   "id": "nexus-md",
+   "name": "NEXUS MINI MD",
+   "online": true,
+   "status": "ok",
+   "linked": 17,
+   "uptime": "483243s",
+   "version": null,
+   "checkedAt": "2026-12-28T06:36:59.949Z"
+  },
+  {
+   "id": "dreadfang",
+   "name": "DREADFANG MD",
+   "online": true,
+   "status": "ok",
+   "linked": 4,
+   "uptime": "371351s",
+   "version": null,
+   "checkedAt": "2026-12-28T06:36:59.992Z"
+  },
+  {
+   "id": "zuko-xmd",
+   "name": "ZUKO XMD",
+   "online": true,
+   "status": "ok",
+   "linked": null,
+   "uptime": "2447144s",
+   "version": null,
+   "checkedAt": "2026-12-28T06:37:00.228Z"
+  },
+  {
+   "id": "zuko-xmd-v2",
+   "name": "ZUKO XMD V2",
+   "online": true,
+   "status": "ok",
+   "linked": null,
+   "uptime": null,
+   "version": null,
+   "checkedAt": "2026-12-28T06:37:00.470Z"
+  },
+  {
+   "id": "lumina",
+   "name": "LUMINA API",
+   "online": false,
+   "status": "offline",
+   "linked": null,
+   "uptime": null,
+   "version": null,
+   "checkedAt": "2026-12-28T06:37:00.647Z"
+  }
+ ]
+}
