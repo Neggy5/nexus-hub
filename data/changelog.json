@@ -1,6 +1,16 @@
 {
- "updatedAt": "2026-12-28T06:38:18.744Z",
+ "updatedAt": "2026-12-28T06:47:06.169Z",
  "commits": [
+  {
+   "hash": "3d62839",
+   "date": "2026-12-28T14:46:45+08:00",
+   "message": "session doctor: use bot diagnostics endpoint"
+  },
+  {
+   "hash": "8fd7b04",
+   "date": "2026-12-28T06:38:18Z",
+   "message": "data snapshot 06:38 UTC"
+  },
   {
    "hash": "bfec998",
    "date": "2026-12-28T14:37:52+08:00",

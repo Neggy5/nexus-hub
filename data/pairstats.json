@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-28T06:38:18.514Z",
+ "updatedAt": "2026-12-28T06:47:05.617Z",
  "stats": {
   "status": "ok",
   "connected": 71,
   "sessionsTracked": 79,
-  "visitors": 16,
-  "visitsToday": 13,
-  "codesGenerated": 1,
+  "visitors": 1,
+  "visitsToday": 1,
+  "codesGenerated": 0,
   "codesToday": 0
  }
 }
