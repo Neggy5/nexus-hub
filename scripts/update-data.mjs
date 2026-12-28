@@ -63,6 +63,7 @@ write('pairstats.json', { updatedAt: new Date().toISOString(), stats: stats.ok ?
 const RAILWAY_TOKEN = process.env.RAILWAY_TOKEN || ''
 let doctor = { updatedAt: new Date().toISOString(), sessions: [], summary: null, error: null }
 if (RAILWAY_TOKEN) {
+  // legacy path (Railway logs parsing) — kept for private hub deployments
   try {
     const q = { query: '{ service(id: "13ac0b79-d04d-47fd-b62a-7a8952276fa7") { deployments(last: 1) { edges { node { id status } } } } }' }
     const res = await fetch('https://backboard.railway.com/graphql/v2', {
@@ -118,6 +119,36 @@ if (RAILWAY_TOKEN) {
     doctor.error = e.message
     console.error('[doctor] failed:', e.message)
   }
+}
+// preferred path: the bot's own diagnostics endpoint (no token needed)
+if (!doctor.sessions.length) {
+  try {
+    const diag = await fetchJson('https://nexusminiv2.com/api/fleet/diagnostics')
+    const b = diag.body
+    if (diag.ok && b?.sessions) {
+      const sessions = b.sessions
+        .filter((s) => s.dropStreak >= 1)
+        .map((s) => ({
+          number: s.number,
+          drops: s.dropStreak,
+          codes: [],
+          minutesSinceLast: null,
+          stableMins: s.stableMins,
+          health: s.health === 'critical' ? '🔴 critical' : s.health === 'unstable' ? '🟠 unstable' : '🟡 watch',
+          advice: s.health === 'critical' ? 'auto-heal will reset — owner must re-pair' : s.health === 'unstable' ? 'watching — likely NAT drop loop' : 'minor',
+          connected: s.connected,
+        }))
+        .sort((a, b) => b.drops - a.drops)
+        .slice(0, 40)
+      doctor = {
+        updatedAt: b.updatedAt || new Date().toISOString(),
+        summary: `${sessions.filter((s) => s.health.startsWith('🔴')).length} critical / ${sessions.length} dropping sessions · ${b.connected} connected`,
+        sessions,
+        error: null,
+      }
+      console.log('[doctor]', doctor.summary)
+    }
+  } catch (e) { doctor.error = e.message; console.error('[doctor] endpoint failed:', e.message) }
 }
 write('doctor.json', doctor)
 
